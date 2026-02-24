@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', 'Segoe UI', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-brand-primary: #6D28D9;
+    --color-brand-dark: #4C1D95;
+    --color-brand-light: #EDE9FE;
+    --color-cream-bg: #FFF7E6;
+    --color-cream-surface: #FFFDF7;
+    --color-text-dark: #1F2937;
+    --color-text-muted: #6B7280;
+    --color-border-soft: rgba(109, 40, 217, 0.20);
+    --color-success: #16A34A;
+    --color-warning: #F59E0B;
+    --color-error: #DC2626;
+
+    --color-white: var(--color-cream-surface);
+
+    --color-gray-50: var(--color-cream-bg);
+    --color-gray-100: #FFF9EC;
+    --color-gray-200: #F3E8FF;
+    --color-gray-300: color-mix(in srgb, var(--color-brand-primary) 20%, transparent);
+    --color-gray-400: #9CA3AF;
+    --color-gray-500: var(--color-text-muted);
+    --color-gray-600: #4B5563;
+    --color-gray-700: #374151;
+    --color-gray-800: #273044;
+    --color-gray-900: var(--color-text-dark);
+    --color-gray-950: #111827;
+
+    --color-indigo-50: #F5F3FF;
+    --color-indigo-100: #EDE9FE;
+    --color-indigo-200: #DDD6FE;
+    --color-indigo-300: #C4B5FD;
+    --color-indigo-400: #A78BFA;
+    --color-indigo-500: #8B5CF6;
+    --color-indigo-600: var(--color-brand-primary);
+    --color-indigo-700: #5B21B6;
+    --color-indigo-800: var(--color-brand-dark);
+    --color-indigo-900: #3B0764;
+
+    --color-emerald-50: #ECFDF3;
+    --color-emerald-100: #D1FAE5;
+    --color-emerald-600: var(--color-success);
+    --color-emerald-700: #15803D;
+    --color-emerald-800: #166534;
+
+    --color-amber-50: #FFFBEB;
+    --color-amber-100: #FEF3C7;
+    --color-amber-500: var(--color-warning);
+    --color-amber-600: #D97706;
+    --color-amber-800: #92400E;
+
+    --color-rose-50: #FEF2F2;
+    --color-rose-100: #FEE2E2;
+    --color-rose-500: var(--color-error);
+    --color-rose-600: #DC2626;
+    --color-rose-700: #B91C1C;
+    --color-rose-800: #991B1B;
+
+    --radius-lg: 10px;
+    --radius-xl: 12px;
+    --radius-2xl: 12px;
+
+    --shadow-sm: 0 1px 2px 0 rgba(76, 29, 149, 0.08);
+    --shadow-md: 0 4px 10px -4px rgba(76, 29, 149, 0.14);
+    --shadow-lg: 0 10px 20px -14px rgba(76, 29, 149, 0.18);
+}
+
+@layer base {
+    html,
+    body {
+        background-color: var(--color-cream-bg);
+        color: var(--color-text-dark);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: var(--color-text-dark);
+        font-weight: 700;
+        letter-spacing: -0.015em;
+    }
+
+    a {
+        color: var(--color-brand-primary);
+    }
+
+    a:hover {
+        color: var(--color-brand-dark);
+    }
+
+    *:focus-visible {
+        outline: 2px solid color-mix(in srgb, var(--color-brand-primary) 55%, transparent);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .app-page {
+        width: 100%;
+        max-width: 1280px;
+        margin-inline: auto;
+        padding: 24px;
+    }
+
+    .app-panel {
+        background-color: var(--color-cream-surface);
+        border: 1px solid var(--color-border-soft);
+        border-radius: 12px;
+        box-shadow: var(--shadow-sm);
+    }
+}
+
+@layer utilities {
+    .border-theme {
+        border-color: var(--color-border-soft);
+    }
+
+    .ring-theme {
+        --tw-ring-color: color-mix(in srgb, var(--color-brand-primary) 40%, transparent);
+    }
+}
